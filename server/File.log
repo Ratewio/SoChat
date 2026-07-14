@@ -1,0 +1,44 @@
+[11:41:20] [INFO] Started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8080]
+[11:41:20] [INFO] connected new Socket[addr=/127.0.0.1,port=52056,localport=8080]
+[11:43:47] [INFO] Started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8080]
+[11:43:47] [INFO] connected new Socket[addr=/127.0.0.1,port=34594,localport=8080]
+[11:51:22] [INFO] Started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8080]
+[11:51:22] [INFO] connected new Socket[addr=/127.0.0.1,port=54564,localport=8080]
+[11:53:05] [INFO] Started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8080]
+[11:53:05] [INFO] connected new Socket[addr=/127.0.0.1,port=57982,localport=8080]
+[11:54:37] [INFO] Started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8080]
+[11:54:37] [INFO] connected new Socket[addr=/127.0.0.1,port=45598,localport=8080]
+[11:56:02] [INFO] Started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8080]
+[11:56:02] [INFO] connected new Socket[addr=/127.0.0.1,port=45314,localport=8080]
+[11:56:02] [INFO] sent message to 1 users
+[12:01:33] [INFO] started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8080]
+[12:01:33] [INFO] connected new Socket[addr=/127.0.0.1,port=43118,localport=8080]
+[12:01:51] [INFO] started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8080]
+[12:01:51] [INFO] connected new Socket[addr=/127.0.0.1,port=46286,localport=8080]
+[12:01:51] [INFO] sent message to 1 users
+[12:05:32] [INFO] started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8082]
+[12:05:32] [INFO] connected new Socket[addr=/127.0.0.1,port=55866,localport=8082]
+[12:05:32] [INFO] sent message to 1 users
+[12:05:44] [INFO] started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8083]
+[12:05:44] [INFO] connected new Socket[addr=/127.0.0.1,port=53518,localport=8083]
+[12:05:44] [INFO] sent message to 1 users
+[12:06:01] [INFO] started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8083]
+[12:06:01] [INFO] connected new Socket[addr=/127.0.0.1,port=39722,localport=8083]
+[12:06:01] [INFO] sent message to 1 users
+[12:06:05] [INFO] started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8083]
+[12:06:05] [INFO] connected new Socket[addr=/127.0.0.1,port=43146,localport=8083]
+[12:06:05] [INFO] sent message to 1 users
+[12:06:30] [INFO] started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8083]
+[12:06:30] [INFO] connected new Socket[addr=/127.0.0.1,port=56224,localport=8083]
+[12:06:31] [INFO] sent message to 1 users
+[12:08:47] [INFO] started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8083]
+[12:08:47] [INFO] connected new Socket[addr=/127.0.0.1,port=56810,localport=8083]
+[12:08:48] [INFO] sent message to 1 users
+[12:16:05] [io.github.ratewio.sochat.Server] [INFO] started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8083]
+[12:16:05] [io.github.ratewio.sochat.Server] [INFO] connected new Socket[addr=/127.0.0.1,port=35896,localport=8083]
+[12:16:06] [io.github.ratewio.sochat.Server] [INFO] sent message to 1 users
+[12:16:06] [io.github.ratewio.sochat.Server] [INFO] Shutting down server
+[12:17:06] [io.github.ratewio.sochat.Server] [INFO] started on ServerSocket[addr=0.0.0.0/0.0.0.0,localport=8083]
+[12:17:06] [io.github.ratewio.sochat.Server] [INFO] connected new Socket[addr=/127.0.0.1,port=55112,localport=8083]
+[12:17:07] [io.github.ratewio.sochat.Server] [INFO] sent message to 1 users
+[12:17:07] [io.github.ratewio.sochat.Server] [INFO] Shutting down server

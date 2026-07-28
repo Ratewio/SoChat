@@ -69,7 +69,7 @@ public record Message(long time, String nickname, String text) {
         return fromBytes(messageBytes);
     }
 
-    public void write(Socket socket) {
+    public boolean write(Socket socket) {
         byte[] messageBytes = toBytes();
 
         try (DataOutputStream out = new DataOutputStream(CloseShieldOutputStream.wrap(socket.getOutputStream()))) {
@@ -84,8 +84,9 @@ public record Message(long time, String nickname, String text) {
             // завершаем запись
             out.flush();
         } catch (IOException e) {
-            throw new RuntimeException(e);
+            return false;
         }
+        return true;
     }
 
     public String toPrettyString() {

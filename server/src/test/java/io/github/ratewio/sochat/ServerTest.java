@@ -11,12 +11,11 @@ class ServerTest {
 
     @Test
     void serverShouldReceiveMessageAndReturnIt() throws Exception {
-
-        try (Server server = new Server(port);
-             Socket socket = new Socket("localhost", port)) {
-
-            //даём проинициализироваться серверу, открыться сокетам
-            Thread.sleep(1000);
+        Server server = new Server(port);
+        //даём проинициализироваться серверу, открыться сокетам
+        server.start();
+        Thread.sleep(1000);
+        try (Socket socket = new Socket("localhost", port)) {
 
             //Отправляем сообщение
             Message message1 = new Message("Josh", "hello world!");
